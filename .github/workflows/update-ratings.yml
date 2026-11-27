@@ -1,0 +1,26 @@
+name: Update pharmacy ratings
+
+on:
+  schedule:
+    - cron: '17 4 * * *' # daily, ~06:17 Cairo time
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/update_ratings.py
+      - name: Commit if changed
+        run: |
+          git config user.name "marslinoedwardassistant-bot"
+          git config user.email "marslinoedwardassistant@gmail.com"
+          git add data/ratings.json
+          git diff --cached --quiet || git commit -m "Update pharmacy ratings"
+          git push
