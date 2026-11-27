@@ -30,6 +30,12 @@ PLACES = {
         "data=!3m1!4b1!4m6!3m5!1s0x1458156895e91ea3:0xa6475b57151e9f2e!8m2"
         "!3d30.1138235!4d31.2897458!16s%2Fg%2F11cs3jk12m?hl=en"
     ),
+    "shubra-general-hospital": (
+        "https://www.google.com/maps/place/%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89"
+        "+%D8%B4%D8%A8%D8%B1%D8%A7+%D8%A7%D9%84%D8%B9%D8%A7%D9%85%E2%80%AD/@30.0732611,31.2523541,17z/"
+        "data=!3m1!4b1!4m6!3m5!1s0x1458407cdf8935ed:0x86f74539d8928b94!8m2"
+        "!3d30.0732611!4d31.2523541!16s%2Fg%2F1tjjfstr?hl=en"
+    ),
 }
 
 
