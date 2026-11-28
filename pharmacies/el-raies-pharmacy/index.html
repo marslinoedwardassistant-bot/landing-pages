@@ -166,13 +166,10 @@ footer a{text-decoration:none;border-bottom:1px solid var(--line)}
 
 <script>
 (function(){
-  var KEY="el-raies-pharmacy";
-  fetch('/landing-pages/data/ratings.json?v='+Date.now()).then(function(r){return r.json()}).then(function(d){
-    var p=d[KEY]; if(!p||!p.rating)return;
+  var p={rating:4.3,count:151,updated:"2026-11-27"};
     var rv=document.getElementById('g-rating'); if(rv)rv.textContent=p.rating+' من 5';
     var rc=document.getElementById('g-count'); if(rc)rc.textContent='('+p.count+' تقييم على جوجل)';
     var rh=document.getElementById('g-rating-h'); if(rh)rh.textContent='تقييم '+p.rating+' على جوجل';
-  }).catch(function(){});
   var els=document.querySelectorAll('.rv');
   if('IntersectionObserver' in window){
     var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
