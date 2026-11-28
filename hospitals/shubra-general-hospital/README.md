@@ -2,7 +2,7 @@
 
 *Public multi-specialty hospital in Shubra with 24h reception and ER.*
 
-<a href="https://marslinoedwardassistant-bot.github.io/landing-pages/hospitals/shubra-general-hospital"><img src="../../assets/badge-live.svg" alt="Open the live page" width="268"></a>
+<a href="https://marslinoedwardassistant-bot.github.io/landing-pages/hospitals/shubra-general-hospital"><img src="../../assets/badge-live.svg" alt="Open the live page" width="300"></a>
 
 ## About the Business
 - Government multi-specialty hospital

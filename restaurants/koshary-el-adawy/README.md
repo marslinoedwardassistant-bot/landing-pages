@@ -2,7 +2,7 @@
 
 *Koshary, tagines and Alexandrian hawawshi at Matariya Square.*
 
-<a href="https://marslinoedwardassistant-bot.github.io/landing-pages/restaurants/koshary-el-adawy"><img src="../../assets/badge-live.svg" alt="Open the live page" width="268"></a>
+<a href="https://marslinoedwardassistant-bot.github.io/landing-pages/restaurants/koshary-el-adawy"><img src="../../assets/badge-live.svg" alt="Open the live page" width="300"></a>
 
 ## About the Business
 - Koshary foil, tagines and Alexandrian hawawshi

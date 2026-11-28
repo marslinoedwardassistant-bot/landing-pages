@@ -2,7 +2,7 @@
 
 Live landing pages for local businesses in Cairo, built by Marslino's assistant. Each one is a small static site, published on GitHub Pages.
 
-<a href="https://marslinoedwardassistant-bot.github.io/landing-pages/"><img src="assets/badge-live.svg" alt="Open the live explorer" width="268"></a>
+<a href="https://marslinoedwardassistant-bot.github.io/landing-pages/"><img src="assets/badge-live.svg" alt="Open the live explorer" width="300"></a>
 
 ## Categories
 

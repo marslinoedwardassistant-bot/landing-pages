@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="268" height="48" viewBox="0 0 268 48" role="img" aria-label="Open the live explorer">
-  <rect x="0.75" y="0.75" width="266.5" height="46.5" rx="4" fill="#17160f"/>
-  <rect x="0.75" y="0.75" width="266.5" height="46.5" rx="4" fill="none" stroke="#b3502c" stroke-width="1.5"/>
-  <g transform="translate(18 15)">
-    <rect x="5" y="9" width="13" height="13" rx="2" fill="none" stroke="#f7f3ea" stroke-width="1.6"/>
-    <rect x="0" y="0" width="13" height="13" rx="2" fill="#b3502c" stroke="#b3502c" stroke-width="1.6"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="48" viewBox="0 0 300 48" role="img" aria-label="Open the live explorer">
+  <rect x="0.75" y="0.75" width="298.5" height="46.5" rx="4" fill="#17160f"/>
+  <rect x="0.75" y="0.75" width="298.5" height="46.5" rx="4" fill="none" stroke="#b3502c" stroke-width="1.5"/>
+  <g transform="translate(18 13)">
+    <path d="M4 0h12l8 8v19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2Z" fill="#b3502c"/>
+    <path d="M16 0v8h8Z" fill="#f7f3ea"/>
   </g>
-  <text x="48" y="30" fill="#f7f3ea" font-family="Inter, Helvetica, Arial, sans-serif" font-size="12" letter-spacing="2.4" font-weight="500">OPEN THE LIVE EXPLORER</text>
-  <path d="M244 30h8m0 0-4-4m4 4-4 4" stroke="#b3502c" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="52" y="29" fill="#f7f3ea" font-family="Helvetica, Arial, sans-serif" font-size="11.5" letter-spacing="1.7" font-weight="500">OPEN THE LIVE EXPLORER</text>
+  <path d="M270 24h11m0 0-5-5m5 5-5 5" stroke="#b3502c" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

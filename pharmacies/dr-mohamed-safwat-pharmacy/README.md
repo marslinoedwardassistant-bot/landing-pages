@@ -2,7 +2,7 @@
 
 *24/7 pharmacy with 24h delivery, El-Kablat branch, El Matariya.*
 
-<a href="https://marslinoedwardassistant-bot.github.io/landing-pages/pharmacies/dr-mohamed-safwat-pharmacy"><img src="../../assets/badge-live.svg" alt="Open the live page" width="268"></a>
+<a href="https://marslinoedwardassistant-bot.github.io/landing-pages/pharmacies/dr-mohamed-safwat-pharmacy"><img src="../../assets/badge-live.svg" alt="Open the live page" width="300"></a>
 
 ## About the Business
 - El-Kablat branch: El-Kablat St, next to El-Sahaba Mosque, El Matariya

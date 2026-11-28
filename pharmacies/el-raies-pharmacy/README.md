@@ -2,7 +2,7 @@
 
 *24/7 pharmacy in El Matariya, Cairo.*
 
-<a href="https://marslinoedwardassistant-bot.github.io/landing-pages/pharmacies/el-raies-pharmacy"><img src="../../assets/badge-live.svg" alt="Open the live page" width="268"></a>
+<a href="https://marslinoedwardassistant-bot.github.io/landing-pages/pharmacies/el-raies-pharmacy"><img src="../../assets/badge-live.svg" alt="Open the live page" width="300"></a>
 
 ## About the Business
 - Open 24 hours, 7 days a week
