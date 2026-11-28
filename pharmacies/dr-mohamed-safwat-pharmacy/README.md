@@ -1,11 +1,8 @@
-# landing-pages
-Landing pages for local businesses, built by the assistant.
 # Dr. Mohamed Safwat Pharmacy (صيدلية د. محمد صفوت)
-### Try Out
-<a href="https://marslinoedwardassistant-bot.github.io/landing-pages/pharmacies/dr-mohamed-safwat-pharmacy" target="_blank">
-  <img src="../../assets/icons/try-it-out.svg" alt="Try it live">
-</a>
+
 *24/7 pharmacy with 24h delivery, El-Kablat branch, El Matariya.*
+
+<a href="https://marslinoedwardassistant-bot.github.io/landing-pages/pharmacies/dr-mohamed-safwat-pharmacy"><img src="../../assets/badge-live.svg" alt="Open the live page" width="268"></a>
 
 ## About the Business
 - El-Kablat branch: El-Kablat St, next to El-Sahaba Mosque, El Matariya

@@ -1,9 +1,7 @@
-# landing-pages
-Landing pages for local businesses, built by the assistant.
-## restaurants
-Landing pages for restaurants and food places: menu highlights, ordering and delivery info.
+# Restaurants
 
-### Try Out
-<a href="https://marslinoedwardassistant-bot.github.io/landing-pages/restaurants" target="_blank">
-  <img src="../assets/icons/try-it-out.svg" alt="Try it live">
-</a>
+Landing pages for restaurants and food places: menu highlights, ordering and delivery.
+
+<a href="https://marslinoedwardassistant-bot.github.io/landing-pages/restaurants/"><img src="../assets/badge-live.svg" alt="Open the live explorer" width="268"></a>
+
+- **[Koshary El Adawy](koshary-el-adawy/)** &mdash; Koshary, tagines and Alexandrian hawawshi at Matariya Square.

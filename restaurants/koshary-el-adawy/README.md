@@ -1,11 +1,8 @@
-# landing-pages
-Landing pages for local businesses, built by the assistant.
 # Koshary El Adawy (كشري العدوي)
-### Try Out
-<a href="https://marslinoedwardassistant-bot.github.io/landing-pages/restaurants/koshary-el-adawy" target="_blank">
-  <img src="../../assets/icons/try-it-out.svg" alt="Try it live">
-</a>
+
 *Koshary, tagines and Alexandrian hawawshi at Matariya Square.*
+
+<a href="https://marslinoedwardassistant-bot.github.io/landing-pages/restaurants/koshary-el-adawy"><img src="../../assets/badge-live.svg" alt="Open the live page" width="268"></a>
 
 ## About the Business
 - Koshary foil, tagines and Alexandrian hawawshi

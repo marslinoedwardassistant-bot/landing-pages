@@ -1,11 +1,8 @@
-# landing-pages
-Landing pages for local businesses, built by the assistant.
 # El Raies Pharmacy (صيدلية الريس)
-### Try Out
-<a href="https://marslinoedwardassistant-bot.github.io/landing-pages/pharmacies/el-raies-pharmacy" target="_blank">
-  <img src="../../assets/icons/try-it-out.svg" alt="Try it live">
-</a>
+
 *24/7 pharmacy in El Matariya, Cairo.*
+
+<a href="https://marslinoedwardassistant-bot.github.io/landing-pages/pharmacies/el-raies-pharmacy"><img src="../../assets/badge-live.svg" alt="Open the live page" width="268"></a>
 
 ## About the Business
 - Open 24 hours, 7 days a week

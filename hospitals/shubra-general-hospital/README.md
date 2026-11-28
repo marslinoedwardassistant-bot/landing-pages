@@ -1,11 +1,8 @@
-# landing-pages
-Landing pages for local businesses, built by the assistant.
 # Shubra General Hospital (مستشفى شبرا العام)
-### Try Out
-<a href="https://marslinoedwardassistant-bot.github.io/landing-pages/hospitals/shubra-general-hospital" target="_blank">
-  <img src="../../assets/icons/try-it-out.svg" alt="Try it live">
-</a>
+
 *Public multi-specialty hospital in Shubra with 24h reception and ER.*
+
+<a href="https://marslinoedwardassistant-bot.github.io/landing-pages/hospitals/shubra-general-hospital"><img src="../../assets/badge-live.svg" alt="Open the live page" width="268"></a>
 
 ## About the Business
 - Government multi-specialty hospital

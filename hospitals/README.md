@@ -1,9 +1,7 @@
-# landing-pages
-Landing pages for local businesses, built by the assistant.
-## hospitals
-Landing pages for hospitals and medical facilities: departments, reception, emergency and contact info.
+# Hospitals
 
-### Try Out
-<a href="https://marslinoedwardassistant-bot.github.io/landing-pages/hospitals" target="_blank">
-  <img src="../assets/icons/try-it-out.svg" alt="Try it live">
-</a>
+Landing pages for hospitals and medical facilities: departments, reception and emergency contacts.
+
+<a href="https://marslinoedwardassistant-bot.github.io/landing-pages/hospitals/"><img src="../assets/badge-live.svg" alt="Open the live explorer" width="268"></a>
+
+- **[Shubra General Hospital](shubra-general-hospital/)** &mdash; Public multi-specialty hospital in Shubra with 24h reception and ER.

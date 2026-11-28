@@ -1,9 +1,8 @@
-# landing-pages
-Landing pages for local businesses, built by the assistant.
-## pharmacies
-Landing pages for local pharmacies: branches, working hours, delivery and contact info.
+# Pharmacies
 
-### Try Out
-<a href="https://marslinoedwardassistant-bot.github.io/landing-pages/pharmacies" target="_blank">
-  <img src="../assets/icons/try-it-out.svg" alt="Try it live">
-</a>
+Landing pages for local pharmacies: branches, opening hours, delivery and contact details.
+
+<a href="https://marslinoedwardassistant-bot.github.io/landing-pages/pharmacies/"><img src="../assets/badge-live.svg" alt="Open the live explorer" width="268"></a>
+
+- **[El Raies Pharmacy](el-raies-pharmacy/)** &mdash; 24/7 pharmacy in El Matariya, Cairo.
+- **[Dr. Mohamed Safwat Pharmacy](dr-mohamed-safwat-pharmacy/)** &mdash; 24/7 pharmacy with 24h delivery, El-Kablat branch, El Matariya.
