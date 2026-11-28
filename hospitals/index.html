@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Landing Pages Explorer</title>
+    <link rel="icon" type="image/png" href="../assets/icons/branch_icon.png" />
+    <link rel="stylesheet" href="../assets/css/style.css" type="text/css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <h1>Landing Pages Explorer</h1>
+      <p>
+        Explore all projects in the
+        <a
+          href="https://github.com/marslinoedwardassistant-bot/landing-pages"
+          target="_blank"
+          >marslinoedwardassistant-bot/landing-pages</a
+        >
+        repository.
+      </p>
+      <ul id="project-list"></ul>
+    </div>
+
+    <script>
+      // Configuration
+      const folder = "hospitals";
+      const projectList = document.getElementById("project-list");
+      const directories = [
+        {
+          name: "Shubra General Hospital",
+          description: "Public multi-specialty hospital in Shubra with 24h reception and ER.",
+          url: "https://marslinoedwardassistant-bot.github.io/landing-pages/hospitals/shubra-general-hospital/",
+        },
+      ];
+      directories.forEach((dir) => {
+        const li = document.createElement("li");
+        li.innerHTML = `<a href="${dir.url}">${dir.name}</a><div class="description">${dir.description}</div>`;
+        projectList.appendChild(li);
+      });
+    </script>
+  </body>
+</html>

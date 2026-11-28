@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Landing Pages Explorer</title>
+    <link rel="icon" type="image/png" href="../assets/icons/branch_icon.png" />
+    <link rel="stylesheet" href="../assets/css/style.css" type="text/css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <h1>Landing Pages Explorer</h1>
+      <p>
+        Explore all projects in the
+        <a
+          href="https://github.com/marslinoedwardassistant-bot/landing-pages"
+          target="_blank"
+          >marslinoedwardassistant-bot/landing-pages</a
+        >
+        repository.
+      </p>
+      <ul id="project-list"></ul>
+    </div>
+
+    <script>
+      // Configuration
+      const folder = "pharmacies";
+      const projectList = document.getElementById("project-list");
+      const directories = [
+        {
+          name: "El Raies Pharmacy",
+          description: "24/7 pharmacy in El Matariya, Cairo.",
+          url: "https://marslinoedwardassistant-bot.github.io/landing-pages/pharmacies/el-raies-pharmacy/",
+        },
+        {
+          name: "Dr. Mohamed Safwat Pharmacy",
+          description: "24/7 pharmacy with 24h delivery, El-Kablat branch, El Matariya.",
+          url: "https://marslinoedwardassistant-bot.github.io/landing-pages/pharmacies/dr-mohamed-safwat-pharmacy/",
+        },
+      ];
+      directories.forEach((dir) => {
+        const li = document.createElement("li");
+        li.innerHTML = `<a href="${dir.url}">${dir.name}</a><div class="description">${dir.description}</div>`;
+        projectList.appendChild(li);
+      });
+    </script>
+  </body>
+</html>
