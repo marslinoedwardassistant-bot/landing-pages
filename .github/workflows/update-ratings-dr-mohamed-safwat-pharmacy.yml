@@ -1,0 +1,31 @@
+name: Update ratings - dr-mohamed-safwat-pharmacy
+
+on:
+  schedule:
+    - cron: '27 4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ratings-push
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python pharmacies/dr-mohamed-safwat-pharmacy/update_ratings.py
+      - name: Commit if changed
+        run: |
+          git config user.name "marslinoedwardassistant-bot"
+          git config user.email "marslinoedwardassistant@gmail.com"
+          git add pharmacies/dr-mohamed-safwat-pharmacy/data/ratings.json
+          git diff --cached --quiet || git commit -m "Update ratings: dr-mohamed-safwat-pharmacy"
+          git pull --rebase -q
+          git push
